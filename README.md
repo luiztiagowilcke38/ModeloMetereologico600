@@ -1,5 +1,5 @@
 
-# Sistema Matemático Avançado de Previsão de Tempestades - Paraná
+# Previsão de Tempestades - Paraná
 
 **Autor:** Luiz Tiago Wilcke  
 **Período de Dados:** 1990 - 2025  
